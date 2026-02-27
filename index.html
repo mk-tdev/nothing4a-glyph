@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nothing Phone (4a) Glyph Interface</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <div class="controls">
+      <h2>Glyph Controls (4a)</h2>
+      <div class="button-grid">
+        <button onclick="playNotification()">Notification (Pulse)</button>
+        <button onclick="playSandTimer()">Sand Timer</button>
+        <button onclick="playCamera()">Camera Timer</button>
+        <button onclick="toggleRecording()">Recording</button>
+      </div>
+    </div>
+    
+    <div class="phone-wrapper">
+      <!-- Hardware Buttons (left and right edges) -->
+      <div class="button volume-up"></div>
+      <div class="button volume-down"></div>
+      <div class="button action-key"></div>
+      <div class="button power"></div>
+      
+      <div class="phone">
+        <div class="internals">
+          <!-- Top section (metal-like with concentric rings and camera) -->
+          <div class="top-section">
+            <div class="screw screw-top-left"></div>
+            <div class="screw screw-top-right"></div>
+            <div class="screw screw-mid-left"></div>
+            
+            <!-- Details below camera -->
+            <div class="lower-vents">
+              <div class="vent"></div>
+              <div class="vent"></div>
+              <div class="vent"></div>
+            </div>
+            
+            <div class="concentric-rings">
+              <div class="ring r1"></div>
+              <div class="ring r2"></div>
+              <div class="ring r3"></div>
+              <div class="ring r4"></div>
+              <div class="ring r5"></div>
+              <div class="ring r6"></div>
+            </div>
+
+            <!-- External LED Flash (Top Center) -->
+            <div class="flash"></div>
+
+            <!-- Camera Module (Horizontal Pill with 3 lenses) -->
+            <div class="camera-enclosure">
+              <div class="camera-module">
+                <div class="dual-lens-pill">
+                  <div class="lens large">
+                    <div class="lens-inner"></div>
+                  </div>
+                  <div class="lens large">
+                    <div class="lens-inner"></div>
+                  </div>
+                </div>
+                <div class="lens large third-lens">
+                  <div class="lens-inner"></div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Vertical Glyph Bar (Integrated on the right side) -->
+            <div class="glyph-bar">
+              <div class="glyph-led white led-1"></div>
+              <div class="glyph-led white led-2"></div>
+              <div class="glyph-led white led-3"></div>
+              <div class="glyph-led white led-4"></div>
+              <div class="glyph-led white led-5"></div>
+              <div class="glyph-led white led-6"></div>
+              <div class="glyph-led red led-7"></div>
+            </div>
+          </div>
+          
+          <!-- Mid and Bottom sections -->
+          <div class="mid-section">
+            <div class="texture-overlay"></div>
+            <div class="curved-cutout"></div>
+            <div class="pill-cutout center-pill"></div>
+            <div class="pill-cutout side-pill"></div>
+            
+            <!-- Branding -->
+            <div class="branding">NOTHING</div>
+            <div class="speaker-grill">
+              <div class="dot"></div><div class="dot"></div><div class="dot"></div><div class="dot"></div>
+            </div>
+          </div>
+
+          <div class="bottom-section">
+             <div class="screw screw-bl"></div>
+             <div class="screw screw-br"></div>
+             <div class="screw screw-bm"></div>
+             <div class="bottom-block"></div>
+          </div>
+
+        </div>
+        <!-- Glass Cover over everything -->
+        <div class="glass-layer"></div>
+      </div>
+    </div>
+  </div>
+  <script src="index.js"></script>
+</body>
+</html>
